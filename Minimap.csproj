@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Minimap</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net35</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Minimap.Assets.minimap.unity3d" />
+    <EmbeddedResource Include="Minimap.Assets.minimap.unity3d" LogicalName="Minimap.Assets.minimap.unity3d" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Core">
+      <HintPath>../.steam/steam/steamapps/common/My Summer Car/mysummercar_Data/Managed/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>../.steam/steam/steamapps/common/My Summer Car/mysummercar_Data/Managed/UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../.steam/steam/steamapps/common/My Summer Car/mysummercar_Data/Managed/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>../.steam/steam/steamapps/common/My Summer Car/mysummercar_Data/Managed/Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="PlayMaker">
+      <HintPath>../.steam/steam/steamapps/common/My Summer Car/mysummercar_Data/Managed/PlayMaker.dll</HintPath>
+    </Reference>
+    <Reference Include="MSCLoader">
+      <HintPath>../.steam/steam/steamapps/common/My Summer Car/mysummercar_Data/Managed/MSCLoader.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
